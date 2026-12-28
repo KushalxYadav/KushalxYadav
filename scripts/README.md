@@ -1,4 +1,21 @@
-# How the banner is made
+# Profile banners
+
+## Portfolio banner
+
+[The current header](../assets/profile.svg) uses the mountain illustration, Geist,
+and Instrument Serif from [my portfolio](https://github.com/KushalxYadav/my-website/tree/f71cda55bc1500c31b0dec353e9a34dce4a0a8cf).
+It embeds the illustration and outlines the lettering so it works in a GitHub
+README without external requests. The asterisk and stars respect reduced motion.
+
+To rebuild it, use a sibling checkout of the portfolio at the linked commit.
+
+```bash
+pip install -r scripts/requirements.txt
+npm ci --prefix ../my-website
+python scripts/build_profile.py ../my-website
+```
+
+## Pulsar banner
 
 `banner.svg` is generated, not drawn.
 

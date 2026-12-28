@@ -1,5 +1,5 @@
 <a href="https://kushalyadav.me">
-  <img src="./banner.svg" width="100%" alt="Kushal Yadav — professional starter of projects. Building things nobody asked for. A ray-traced white-hot pulsar glows on the right.">
+  <img src="./assets/profile.svg" width="100%" alt="Kushal Yadav — Designer &amp; developer. I was going to keep it simple. A hiker looks up at a black hole above the mountains.">
 </a>
 
 <p align="center">
@@ -16,7 +16,7 @@
 
 I build things nobody asked for, and now and then I finish one. Mostly Python and TypeScript: command-line tools, GitHub Actions, small real-time apps, and browser games that make noise.
 
-My best work starts as a side quest. Case in point: I needed a banner for this page and ended up writing a ray tracer for curved spacetime.
+My best work starts as a side quest. Case in point: I once needed a banner for this page and ended up writing a ray tracer for curved spacetime.
 
 <br>
 
@@ -45,5 +45,5 @@ My best work starts as a side quest. Case in point: I needed a banner for this p
 <br>
 
 <p align="center">
-  <sub>The banner is a pulsar — a 10 km neutron star — ray-traced from scratch in Python through its own curved spacetime, then put through a simulated telescope. No stock art, no image generator — <a href="https://github.com/KushalxYadav/KushalxYadav/tree/main/scripts">see how</a>.</sub>
+  <sub>I kept the <a href="https://github.com/KushalxYadav/KushalxYadav/blob/main/banner.svg">old pulsar banner</a>. Here’s <a href="https://github.com/KushalxYadav/KushalxYadav/tree/main/scripts#pulsar-banner">how I bent light around a neutron star in Python</a>.</sub>
 </p>
