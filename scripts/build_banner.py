@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Compose banner.svg and the link buttons.
+"""Compose the archived pulsar banner.svg.
 
 GitHub renders README images in a sandbox: no scripts, no web fonts, no
 external requests. So everything here is self-contained:
@@ -244,31 +244,11 @@ def build_banner(render, out):
     print(f"wrote {out}  {os.path.getsize(out) / 1024:.0f} KB")
 
 
-# ---------------------------------------------------------------- links ----
-def build_link(label, out):
-    mono_m = Face("JetBrainsMono-Medium.ttf")
-    size, pad, h = 13, 18, 38
-    d, w = mono_m.outline(label, size, pad, h / 2 + size * 0.36, tracking=0.16)
-    ax = pad + w + 12                                    # arrow origin
-    total = ax + 9 + pad
-    svg = (f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {num(total)} {h}" width="{num(total)}" height="{h}" '
-           f'role="img" aria-label="{label.title()}"><title>{label.title()}</title>'
-           f'<rect x=".5" y=".5" width="{num(total - 1)}" height="{h - 1}" rx="9.5" fill="#07080D" stroke="#34353D"/>'
-           f'{path(d, INK)}'
-           f'<path d="M{num(ax)} {h / 2 + 4.5}l9-9m-6.5 0h6.5v6.5" fill="none" stroke="{ICE}" stroke-width="1.6" '
-           f'stroke-linecap="round" stroke-linejoin="round"/></svg>\n')
-    with open(out, "w") as f:
-        f.write(svg)
-
-
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--render", default=os.path.join(ROOT, "build", "neutronstar"))
     args = ap.parse_args()
     build_banner(args.render, os.path.join(ROOT, "banner.svg"))
-    os.makedirs(os.path.join(ROOT, "assets"), exist_ok=True)
-    for label in ("PORTFOLIO", "EMAIL", "LINKEDIN", "INSTAGRAM", "X"):
-        build_link(label, os.path.join(ROOT, "assets", f"link-{label.lower()}.svg"))
 
 
 if __name__ == "__main__":

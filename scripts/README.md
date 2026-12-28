@@ -1,13 +1,20 @@
-# Profile banners
+# Profile artwork
 
-## Portfolio banner
+## GitHub profile
 
-[The current header](../assets/profile.svg) uses the mountain illustration, Geist,
-and Instrument Serif from [my portfolio](https://github.com/KushalxYadav/my-website/tree/f71cda55bc1500c31b0dec353e9a34dce4a0a8cf).
-It embeds the illustration and outlines the lettering so it works in a GitHub
-README without external requests. The asterisk and stars respect reduced motion.
+The [header](../assets/profile.svg) pairs a Git commit with an astronaut on the
+moon. I used an AI-generated illustration ([astronaut.webp](astronaut.webp))
+and the Geist and Instrument Serif fonts from [my portfolio](https://github.com/KushalxYadav/my-website/tree/f71cda55bc1500c31b0dec353e9a34dce4a0a8cf).
+The SVG embeds the illustration and outlines the lettering. Reduced motion
+stops the drift, blinking cursor and spinning asterisk.
 
-To rebuild it, use a sibling checkout of the portfolio at the linked commit.
+[build_profile.py](build_profile.py) also draws the moonlit lake and waveform
+tunnel, the social links, the light and dark section headings and the email
+link. It writes the finished SVGs to `assets/`. Edit the script to update
+the graphics and keep the image descriptions in the main README in sync.
+
+To rebuild everything in `assets/`, use a sibling checkout of the portfolio at
+the linked commit.
 
 ```bash
 pip install -r scripts/requirements.txt

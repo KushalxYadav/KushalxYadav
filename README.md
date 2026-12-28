@@ -1,6 +1,8 @@
-<a href="https://kushalyadav.me">
-  <img src="./assets/profile.svg" width="100%" alt="Kushal Yadav — Designer &amp; developer. I was going to keep it simple. A hiker looks up at a black hole above the mountains.">
-</a>
+<p>
+  <a href="https://kushalyadav.me">
+    <img src="./assets/profile.svg" width="100%" alt="Kushal Yadav — Designer &amp; developer. An astronaut on the moon types git commit -m &quot;one small step&quot;.">
+  </a>
+</p>
 
 <p align="center">
   <a href="https://kushalyadav.me"><img src="./assets/link-portfolio.svg" height="34" alt="Portfolio"></a>
@@ -10,40 +12,55 @@
   <a href="https://x.com/Kushal_ydvv"><img src="./assets/link-x.svg" height="34" alt="X"></a>
 </p>
 
-<br>
+I’m **Kushal**, a data science student at SASTech. I design interfaces and write the code underneath them. How far underneath depends on the week.
 
-### About
+I had a few opinions about how windows should move. Now I’m writing a [Wayland compositor in Rust](https://kushalyadav.me/#aether). I also used PyTorch to train [NCM-Mini](https://kushalyadav.me/#ncm) on children’s stories to see if it could sketch out a plot before choosing the words.
 
-I build things nobody asked for, and now and then I finish one. Mostly Python and TypeScript: command-line tools, GitHub Actions, small real-time apps, and browser games that make noise.
+<h3>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/work-dark.svg">
+    <img src="./assets/work-light.svg" alt="Selected work">
+  </picture>
+</h3>
 
-My best work starts as a side quest. Case in point: I once needed a banner for this page and ended up writing a ray tracer for curved spacetime.
-
-<br>
-
-### Selected work
-
-| Project | What it does | Built with |
-| :-- | :-- | :-- |
-| [**AI-PR-reviewer**](https://github.com/KushalxYadav/AI-PR-reviewer) | A GitHub Action that has Gemini read every pull request for bugs and security issues, then posts a severity-ranked review. One workflow file, one secret. | TypeScript · GitHub Actions · Gemini API |
-| [**Anything-into-binary**](https://github.com/KushalxYadav/Anything-into-binary) | `binconv` turns text, web articles or any file into bits, hex or base64, and back again. UTF-8 safe, Hindi and emoji included. | Python · trafilatura |
-| [**1am-void**](https://github.com/KushalxYadav/1am-void) | An anonymous real-time chat that only opens between 1 and 5 AM IST. The rest of the day, the void is closed. | FastAPI · WebSockets · SQLite · PWA |
-| [**The-Rabbit-Hole**](https://github.com/KushalxYadav/The-Rabbit-Hole) | A six-level sound puzzle game. Headphones on: the clues are spatial. | Canvas · Web Audio · zero dependencies |
-
-<br>
-
-### Stack
-
-| Area | Tools |
-| :-- | :-- |
-| **Languages** | Python, TypeScript, JavaScript, HTML & CSS |
-| **Backend** | FastAPI, Node.js, WebSockets, SQLite |
-| **Frontend** | Canvas 2D, Web Audio API, Progressive Web Apps |
-| **AI** | Gemini API |
-| **Graphics & numerics** | NumPy, Numba, SciPy |
-| **Tooling** | Git, GitHub Actions, Vitest, Bun |
-
-<br>
-
-<p align="center">
-  <sub>I kept the <a href="https://github.com/KushalxYadav/KushalxYadav/blob/main/banner.svg">old pulsar banner</a>. Here’s <a href="https://github.com/KushalxYadav/KushalxYadav/tree/main/scripts#pulsar-banner">how I bent light around a neutron star in Python</a>.</sub>
+<p>
+  <a href="https://github.com/KushalxYadav/1am-void">
+    <img src="./assets/void.svg" width="100%" alt="1am void — FastAPI and WebSockets. Open repository.">
+  </a>
 </p>
+
+My anonymous chat room only lets you in between **1 and 5 AM IST**. Try connecting at noon and the server replies, “The void is closed.” Easily my favourite error message.
+
+<p>
+  <a href="https://github.com/KushalxYadav/The-Rabbit-Hole">
+    <img src="./assets/signal.svg" width="100%" alt="The Rabbit Hole — Canvas and Web Audio. Open repository.">
+  </a>
+</p>
+
+I made six puzzles you solve by listening. **Where a sound comes from** can matter as much as what you hear. Try headphones, or turn on Visual Assist for on-screen clues.
+
+<h3>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/more-dark.svg">
+    <img src="./assets/more-light.svg" alt="Side quests">
+  </picture>
+</h3>
+
+[**Pulsar**](https://github.com/KushalxYadav/KushalxYadav/tree/main/scripts#pulsar-banner) · Python, NumPy, Numba<br>
+I needed a [banner for this page](https://github.com/KushalxYadav/KushalxYadav/blob/main/banner.svg). Somewhere along the way I wrote a ray tracer to bend light around a neutron star. Then I changed the banner.
+
+[**AI PR Reviewer**](https://github.com/KushalxYadav/AI-PR-reviewer) · TypeScript, GitHub Actions, Gemini<br>
+I wanted a second pair of eyes on my pull requests. This one reads the diff and puts the most serious issues first.
+
+[**binconv**](https://github.com/KushalxYadav/Anything-into-binary) · Python, trafilatura<br>
+My command-line tool turns text, articles and files into bits, hex or Base64 and back. Even `नमस्ते` survives the round trip.
+
+[See all my repositories](https://github.com/KushalxYadav?tab=repositories)
+
+<p>
+  <a href="mailto:kushalyadavx0l@gmail.com">
+    <img src="./assets/hello.svg" width="100%" alt="Say hello — kushalyadavx0l@gmail.com">
+  </a>
+</p>
+
+<p align="center">What did your last “quick fix” turn into?</p>
